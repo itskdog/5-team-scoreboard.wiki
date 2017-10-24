@@ -2,7 +2,7 @@
 
 ## Setting up the program
 
-1.	Make sure that `scores.csv` is in the same folder as the program. This is where the settings and scores are taken from.
+1.	Rename `scores-sample.csv` (found in the repository code) to `scores.csv`.
 2.	Input the team info into `scores.csv`:
     * Team names into the "Name" column
     * Colours (RGB values between 0 and 255 – search Google for "[colour picker](https://www.google.co.uk/search?q=colour+picker)" to get an easy colour picker) into the "Red", "Green" and "Blue" columns
